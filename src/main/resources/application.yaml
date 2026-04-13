@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: apps   # you can keep "apps" if you want, but "ems" is cleaner
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/emp?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
+    username: root
+    password: 12345678
+
+  jpa:
+    hibernate:
+      ddl-auto: update        # automatically creates/updates tables
+    show-sql: true            # shows SQL queries in console (helpful for learning)
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+server:
+  port: 8085
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
